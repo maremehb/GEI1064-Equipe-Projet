@@ -1,0 +1,23 @@
+--------------------------------- Version Log ----------------------------------
+Version                                 Path
+System Generator 2022.2                 C:/Xilinx/Vivado/2022.2
+Matlab 9.10.0.2198249 (R2021a) Update 8 C:\Program Files\MATLAB\R2021a
+Vivado 2022.2                           C:/Xilinx/Vivado/2022.2
+--------------------------------------------------------------------------------
+Summary of Errors:
+Error 0001: Illegal number of bits
+     Block: 'A1_LMS/FIR_datapath/AddSub4'
+--------------------------------------------------------------------------------
+
+Error 0001:
+
+Reported by:
+  'A1_LMS/FIR_datapath/AddSub4'
+
+Details:
+The data width on the s output port of this block grew to over
+4096 bits, and consequently rate and type propagation was aborted.
+
+Check for unstable feedback through this block via the use of
+full precision arithmetic.
+--------------------------------------------------------------------------------

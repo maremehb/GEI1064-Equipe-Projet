@@ -1,0 +1,24 @@
+--------------------------------- Version Log ----------------------------------
+Version                                 Path
+System Generator 2022.2                 C:/Xilinx/Vivado/2022.2
+Matlab 9.10.0.2198249 (R2021a) Update 8 C:\Program Files\MATLAB\R2021a
+Vivado 2022.2                           C:/Xilinx/Vivado/2022.2
+--------------------------------------------------------------------------------
+Summary of Errors:
+Error 0001: Sysgen license checkout failed.
+ Environment variable XIL...
+     Block: Unspecified
+--------------------------------------------------------------------------------
+
+Error 0001:
+
+Reported by:
+  Unspecified
+
+Details:
+Sysgen license checkout failed.
+ Environment variable XILINXD_LICENSE_FILE is not set.
+ Environment variable LM_LICENSE_FILE is not set.
+ License search path: C:\Users\marem\AppData\Roaming\XilinxLicense;C:\.Xilinx;C:\Xilinx\Vivado\2022.2\data\ipcore_licenses
+
+--------------------------------------------------------------------------------
